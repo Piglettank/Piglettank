@@ -11,5 +11,5 @@
 
 <p>
   <img align="center" width="64" height="64" alt="pig_sleep" src="https://github.com/user-attachments/assets/104bea8a-b12a-417d-93da-21059fe3c647" />
-  &nbsp;Various stuff from <a href="https://github.com/Piglettank/volleyball-rotations">volleyball coach apps</a> to <a href="https://github.com/Piglettank/pokemon_chart">type charts</a> for the Pokémon games can be found here
+  &nbsp;Various stuff from a <a href="https://github.com/Piglettank/volleyball-rotations">volleyball coach app</a> to a <a href="https://github.com/Piglettank/pokemon_chart">type chart</a> for the Pokémon games can be found here
 </p>
