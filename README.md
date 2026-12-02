@@ -7,7 +7,7 @@
 
 <p>
   <img align="center" width="64" height="64" alt="pig_cool_ish" src="https://github.com/user-attachments/assets/7577acaf-92c4-43aa-90b0-d9838a60c312" />
-  &nbsp;This <b><a href="https://www.fallberg.dev">website</a></b> is where I keep my cool stuff B)
+  &nbsp;My <b><a href="https://www.fallberg.dev">website</a></b> is where I keep my cool stuff B)
 </p>
 
 <p>
