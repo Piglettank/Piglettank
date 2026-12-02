@@ -1,6 +1,7 @@
-<img width="128" height="128" alt="pig_happy" src="https://github.com/user-attachments/assets/3c60a531-622c-4b8d-bcb8-d898bf2a90d4" />
-
-<div style="font-size: 32px"><b>Weeelcoooome!</b></div>
+<h1>
+  <img align="center" width="128" height="128" alt="pig_cool_ish" src="https://github.com/user-attachments/assets/3c60a531-622c-4b8d-bcb8-d898bf2a90d4" />
+  <b>Weeelcooome!</b>
+</h1>
 
 <br>
 
@@ -11,5 +12,5 @@
 
 <p>
   <img align="center" width="64" height="64" alt="pig_sleep" src="https://github.com/user-attachments/assets/104bea8a-b12a-417d-93da-21059fe3c647" />
-  &nbsp;Various stuff from a <a href="https://github.com/Piglettank/volleyball-rotations">volleyball coach app</a> to a <a href="https://github.com/Piglettank/pokemon_chart">type chart</a> for the Pokémon games can be found here
+  &nbsp;This GitHub holds goodies like <a href="https://github.com/Piglettank/volleyball-rotations">volleyball rotations web app</a> and <a href="https://github.com/Piglettank/pokemon_chart">Pokémon type chart</a>. Enjoy!
 </p>
