@@ -1,13 +1,4 @@
 ## Welcome schwelcome
-<b>Learning progress...</b>\
-\
-🚀 Flutter \
-🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛
-\
-\
-🪐 Astro (Check out my [website](https://piglettank.github.io))\
-🟩🟩⬛⬛⬛⬛⬛⬛⬛⬛
-\
-\
-🤖 Godot \
-🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛
+You can find my stuff on my [website](https://www.fallberg.dev). 
+
+Various stuff from [volleyball coach apps](https://github.com/Piglettank/volleyball-rotations) to [Pokémon rom hacks](https://github.com/Piglettank/pokeemerald-expansion) can be found here.
